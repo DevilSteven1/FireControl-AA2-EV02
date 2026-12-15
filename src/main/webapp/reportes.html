@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FireControl - Reportes</title>
+        <link rel="stylesheet" href="css/Diseño.css">
+        <script src="js/funtion.js" defer></script>
+        </head>
+    <body>
+        <header class="encabezado">
+            <div class="contenedor navegacion">
+                <div class="logo">FireControl</div>
+                <nav>
+                    <a href="index.html">Inicio</a>
+                    <a href="apartamentos">Monitoreo</a>
+                    <a href="reportes.html">Reportes</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="seccion-reportes">
+                <div class="contenedor">
+                    <div class="encabezado-modulo">
+                        <div>
+                            <h1>Reportes de monitoreo</h1>
+                            <p>Consulta el historial de eventos y estados registrados por el sistema FireControl.</p>
+                        </div>
+                        <div class="resumen-reportes">
+                            <div class="tarjeta">
+                                <h2 id="total-eventos">5</h2>
+                                <p>Eventos registrados</p>
+                            </div>
+                            <div class="tarjeta">
+                                <h2 id="total-alerta-reporte">1</h2>
+                                <p>Alertas generadas</p>
+                            </div>
+                            <div class="tarjeta">
+                                <h2 id="total-normales">4</h2>
+                                <p>Eventos normales</p>
+                            </div>
+                        </div>
+                        
+                        <div class="filtros-reportes">
+                            <h2>Filtros de búsqueda</h2>
+
+                            <form id="formulario-reportes">
+                                <div class="fila-formulario">
+                                    <div class="campo-formulario">
+                                        <label for="fecha-inicial">Fecha inicial</label>
+                                        <input type="date" id="fecha-inicial" name="fecha-inicial">
+                                    </div>
+
+                                    <div class="campo-formulario">
+                                        <label for="fecha-final">Fecha final</label>
+                                        <input type="date" id="fecha-final" name="fecha-final">
+                                    </div>
+
+                                    <div class="campo-formulario">
+                                        <label for="tipo-evento">Tipo de evento</label>
+                                        <select id="tipo-evento" name="tipo-evento">
+                                            <option value="">Todos</option>
+                                            <option value="alarma">Alarma</option>
+                                            <option value="temperatura">Temperatura</option>
+                                            <option value="humo">Humo</option>
+                                            <option value="dispositivo">Dispositivo</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="boton">Consultar reporte</button>
+                                <button type="reset" class="boton">Limpiar filtros</button>
+                                <p id="mensaje-reportes" role="status" aria-live="polite"></p>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="tabla-reportes">
+                        <h2>Historial de eventos</h2>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Apartamento</th>
+                                    <th>Evento</th>
+                                    <th>Descripción</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tabla-eventos">
+                                <tr>
+                                    <td>13/09/2026 16:45</td>
+                                    <td>Torre 2 - 302</td>
+                                    <td>Dispositivo</td>
+                                    <td>Verificación de conexión</td>
+                                    <td>
+                                        <span class="estado activo">Correcto</span>
+                                    </td>
+                                    </tr>
+                                    <tr>
+                                        <td>13/09/2026 14:20</td>
+                                        <td>Torre 1 - 204</td>
+                                        <td>Temperatura</td>
+                                        <td>Temperatura dentro del rango normal</td>
+                                        <td>
+                                            <span class="estado activo">Normal</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>13/09/2026 12:35</td>
+                                        <td> Torre 2 - 302</td>
+                                        <td>Alarma</td>
+                                        <td>Activación del sistema de alarmas</td>
+                                        <td>
+                                            <span class="estado alerta">Alerta</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>12/09/2026 21:10</td>
+                                        <td>Torre 1 - 101</td>
+                                        <td>Humo</td>
+                                        <td>No se detectó presencia de humo</td>
+                                        <td>
+                                            <span class="estado activo">Normal</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>12/09/2026 18:30</td>
+                                        <td>Torre 2 - 405</td>
+                                        <td>Dispositivo</td>
+                                        <td>Dispositivo desconectado</td>
+                                        <td>
+                                            <span class="estado inactivo">Inactivo</span>
+                                        </td>
+                                    </tr>
+                                    </tbody>
+                                    </table>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="pie">
+            <p>© 2026 FireControl - Sistema de monitoreo contra incendios</p>
+        </footer>
+        </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FireControl - iniciar sesion</title>
+        <link rel="stylesheet"href="css/Diseño.css">
+        <script src="js/funtion.js" defer></script>
+    </head>
+
+    <body>
+        <header class="encabezado">
+            <div class="contenedor navegacion">
+                <div class="logo">
+                    <a href="index.html" style="color: inherit; text-decoration: none;">FireControl </a>
+                </div>
+                    <nav>
+                        <a href="index.html">inicio</a>
+                    </nav>
+            </div>
+        </header>
+        <main>
+            <section class="seccion-login">
+                <div class="login-contenedor">
+                    <h1>Iniciar sesión</h1>
+                        <p>Ingresa tus datos para acceder al sistema FireControl.</p>
+                            <form id="login-form">
+                                <div class="campo-formulario">
+                                    <label for="usuario">Usuario o correo electrónico</label>
+                                        <input type="email" id="usuario" name="usuario" placeholder="ejemplo@correo.com" autocomplete="username" required>
+                                </div>
+                                    <div class="campo-formulario">
+                                        <label for="contraseña">Contraseña</label>
+                                            <input type="password" id="contraseña" name="contraseña" placeholder="Ingresa tu contraseña" autocomplete="current-password" required>
+                                    </div>
+                                        <button type="submit" class="boton">Iniciar sesión</button>
+                                            <p id="mensaje-login" role="status" aria-live="polite"></p>
+                            </form>
+                                <p>
+                                    <a href="index.html" class="enlace-regreso">Volver al inicio</a>
+                                </p>
+                </div>
+            </section>
+        </main>
+        <footer class="pie">
+            <p>© 2026 FireControl - Sistema de monitoreo contra incendios</p>
+        </footer>
+    </body>
+    </html>

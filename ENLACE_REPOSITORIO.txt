@@ -1,0 +1,4 @@
+PENDIENTE: crear el repositorio remoto en GitHub y pegar aquí su URL pública o la URL de acceso solicitada por el instructor.
+
+Comando de vinculación:
+git remote add origin https://github.com/USUARIO/REPOSITORIO.git
