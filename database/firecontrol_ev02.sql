@@ -18,6 +18,11 @@ CREATE TABLE IF NOT EXISTS apartamento (
     CONSTRAINT uq_apartamento_torre_numero UNIQUE (torre, numero)
 ) ENGINE=InnoDB;
 
+-- Compatibilidad con una tabla APARTAMENTO creada previamente según el modelo relacional.
+ALTER TABLE apartamento
+    ADD COLUMN IF NOT EXISTS nombre_residente VARCHAR(100) NOT NULL DEFAULT '',
+    ADD COLUMN IF NOT EXISTS telefono_residente VARCHAR(20) NOT NULL DEFAULT '';
+
 CREATE TABLE IF NOT EXISTS dispositivo (
     id_dispositivo INT AUTO_INCREMENT PRIMARY KEY,
     tipo VARCHAR(50) NOT NULL,
